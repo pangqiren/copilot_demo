@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Simple Todo App</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Todo App</h1>
+    <form id="todo-form" class="todo-form">
+      <input id="todo-input" type="text" placeholder="Add a todo" autocomplete="off" />
+      <button type="submit">Add</button>
+    </form>
+    <ul id="todo-list" class="todo-list" aria-live="polite"></ul>
+    <p class="hint">Click the trash icon to delete an item.</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
